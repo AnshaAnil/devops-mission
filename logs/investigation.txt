@@ -1,0 +1,31 @@
+5 largest files
+4.0K	./logs/investigation.txt
+0	./scripts/deploy.sh
+0	./logs/error.log
+0	./archive/README.md
+0	./application/frontend/js/app.js
+size of each major directory
+52K	application/
+4.0K	archive/
+4.0K	backup/
+8.0K	logs/
+4.0K	scripts/
+.log files
+./logs/error.log
+modified during the current calender day
+./application/frontend/js/app.js
+./application/frontend/index.html
+./application/frontend/css/style.css
+./application/database/backup/backup.sql
+./application/database/schema/database.sql
+./application/backend/config/server.conf
+./logs/investigation.txt
+./logs/error.log
+./archive/README.md
+./scripts/deploy.sh
+empty directories
+./application/frontend/images
+./application/database/data
+./application/backend/tests
+./application/backend/src
+./backup
